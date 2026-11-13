@@ -20,3 +20,6 @@ v.lzcdn27.com
 拷贝漫画接口服务地址
 1、https://api.2026copy.com
 2、https://api.copy202601.com
+
+路漫漫域名
+https://www.lmm22.com
