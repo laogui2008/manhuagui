@@ -47,11 +47,11 @@ a. 只有在应用被完全杀掉(从任务栏中划掉)的情况下，启动应
 b. 在系统设置允许应用通知的情况下，如果获取的最新网址与当前使用的网址不一致，更新成功，会收到通知。
 c. Rawkuma漫画有avif格式的图片，因此引入`io.github.awxkee:avif-coder-coil`依赖，导致APK体积变大。
 
-<img src="screenshots/v1.0.7/01.jpg" width="47%" style="margin-right: 10px;"  />
-<img src="screenshots/v1.0.7/02.jpg" width="47%" />
-<img src="screenshots/v1.0.7/03.jpg" width="47%" style="margin-right: 10px;" />
-<img src="screenshots/v1.0.7/04.jpg" width="47%" />
-<img src="screenshots/v1.0.7/05.jpg" width="47%" />
+| | |
+| :---: | :---: |
+| <img src="screenshots/v1.0.7/01.jpg" /> | <img src="screenshots/v1.0.7/02.jpg" /> |
+| <img src="screenshots/v1.0.7/03.jpg" /> | <img src="screenshots/v1.0.7/04.jpg" /> |
+| <img src="screenshots/v1.0.7/05.jpg" /> | |
 
 ##### 20261017
 1. 在"我的"新增一个观看动漫入口。
